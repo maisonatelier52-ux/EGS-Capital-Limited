@@ -10,11 +10,11 @@ export default function Header() {
   return (
     <>
       <div className="top-sectiion">
-        <Link href="/home" title="link">
+        <Link href="/" title="EGS Capital Limited">
           <Image src="/images/LOGO EGS W.png" className="logo" alt="LOGO" width={200} height={55} style={{ height: '55px', width: 'auto' }} />
         </Link>
         <div className="category-section">
-          <p className="category"><Link href="/home" title="link">home</Link></p>
+          <p className="category"><Link href="/" title="link">home</Link></p>
           <p className="category"><Link href="/overview" title="link">Company Overview</Link></p>
           <p className="category"><Link href="/solutions" title="link">Solutions</Link></p>
           <p className="category"><Link href="/leadership" title="link">Leadership</Link></p>
@@ -31,7 +31,7 @@ export default function Header() {
         />
       </div>
       <div className={`category-section b${menuOpen ? ' show' : ''}`}>
-        <p className="category"><Link href="/home" title="link" onClick={() => setMenuOpen(false)}>home</Link></p>
+        <p className="category"><Link href="/" title="link" onClick={() => setMenuOpen(false)}>home</Link></p>
         <p className="category"><Link href="/overview" title="link" onClick={() => setMenuOpen(false)}>Company Overview</Link></p>
         <p className="category"><Link href="/solutions" title="link" onClick={() => setMenuOpen(false)}>Solutions</Link></p>
         <p className="category"><Link href="/leadership" title="link" onClick={() => setMenuOpen(false)}>Leadership</Link></p>

@@ -1,0 +1,116 @@
+#egs-important-notice.egs-notice {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: min(83%, 100vw);
+  z-index: 99999;
+  box-sizing: border-box;
+  transform: translate(-50%, -50%) scale(0.9);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 280ms ease, opacity 280ms ease;
+  background: rgba(12, 12, 12, 0.94);
+}
+
+#egs-important-notice.egs-notice.egs-notice--visible {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#egs-important-notice .egs-notice__panel {
+  position: relative;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  max-height: 100vh;
+  overflow: hidden;
+  padding: 50px 50px 30px;
+}
+
+#egs-important-notice .egs-notice__title {
+  margin: 0 40px 10px 0;
+  font-size: 28px;
+  font-weight: 650;
+  padding-bottom: 10px;
+  letter-spacing: 0.2px;
+  font-family: "Avenir", sans-serif;
+}
+
+#egs-important-notice .egs-notice__body p {
+  margin: 0;
+  font-family: "Avenir", sans-serif;
+  font-size: 12.9px;
+  color: #d7d7d7;
+  font-weight: 100;
+  word-spacing: -0.06rem;
+  line-height: 2.2;
+}
+
+#egs-important-notice .egs-notice__body a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+#egs-important-notice .egs-notice__x {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  background: transparent;
+  color: inherit;
+  font-size: 26px;
+  line-height: 1;
+}
+
+#egs-important-notice .egs-notice__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+#egs-important-notice .egs-notice__btn {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #ffffff;
+  color: #000000;
+  font-size: 14px;
+  font-weight: 100;
+  font-family: "Avenir", sans-serif;
+}
+
+@media (max-width: 480px) {
+  #egs-important-notice.egs-notice {
+    background: rgba(3, 3, 3, 0.94);
+  }
+
+  #egs-important-notice .egs-notice__title {
+    font-size: 20px;
+  }
+
+  #egs-important-notice .egs-notice__panel {
+    padding: 50px 20px 20px;
+  }
+
+  #egs-important-notice .egs-notice__actions {
+    padding-top: 20px;
+  }
+
+  #egs-important-notice .egs-notice__btn {
+    border-radius: 5px;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+}
